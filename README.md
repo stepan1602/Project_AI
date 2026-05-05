@@ -10,27 +10,17 @@
 - Початківці Python
 - Розробники, які шукають AI-помічника
 
----
 
-## ⚙Технології
+
+## Технології
 - Python
 - Streamlit
 - Google Gemini API
 - REST API
 
----
 
 ## Функціонал
 - Чат з AI
 - Генерація Python коду
 - Обробка запитів через Gemini API
 - Стабільна робота з fallback моделями
-
----
-
-## Як запустити
-
-### 1. Клонувати репозиторій
-```bash
-git clone https://github.com/your-username/ai-project.git
-cd ai-project
